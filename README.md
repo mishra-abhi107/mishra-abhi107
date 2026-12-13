@@ -1,6 +1,6 @@
 # Hi, I'm a Senior Full Stack Developer 👋
 
-I'm a software engineer with **10+ years of overall experience**, including **7+ years in Web Development** and **3 years in Software Development Engineer in Test (SDET)**. I specialize in building scalable, high-performance web applications across frontend and backend technologies.
+I'm a software engineer with **10+ years of overall experience**, including **7+ years in Web Development** and initial **3 years in Software Development Engineer in Test (SDET)**. I specialize in building scalable, high-performance web applications across frontend and backend technologies.
 
 
 💻 **_Technical Skills_**
